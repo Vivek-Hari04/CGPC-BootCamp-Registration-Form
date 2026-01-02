@@ -1,0 +1,106 @@
+<!-- Registration Form -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section>
+      <h1>Registration Form</h1>
+      <form action="">
+        <label id="hd" for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          placeholder="Enter your full name"
+          required
+        />
+        <br />
+        <label id="hd" for="dob">Date of Birth</label>
+        <input type="date" id="dob" required />
+        <br />
+        <label id="hd" for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="someone@example.com"
+          required
+        />
+        <br />
+        <label id="hd" for="gender">Gender</label>
+        <div id="gender-section">
+          <input type="radio" id="male" name="gender" value="male" />
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female" />
+          <label for="female">Female</label>
+          <input type="radio" id="other" name="gender" value="other" />
+          <label for="other">Other</label>
+        </div>
+        <br />
+        <div>
+          <label id="hd" for="pass">Password</label>
+          <input
+            type="password"
+            id="pass"
+            placeholder="Enter your password"
+            required
+          />
+          <label id="hd" for="confirm">Confirm Password</label>
+          <input
+            type="password"
+            id="confirm"
+            placeholder="Confirm your password"
+            required
+          />
+        </div>
+        <label id="hd" for="phno">Phone Number</label>
+        <input
+          type="tel"
+          id="phno"
+          pattern="[0-9]{10}"
+          placeholder="9876543210"
+          required
+        />
+        <br />
+        <label id="hd" for="department">Department</label>
+        <select id="department" required>
+          <option value="cse">CSE</option>
+          <option value="ece">ECE</option>
+          <option value="eee">EEE</option>
+          <option value="robo">ROBO</option>
+          <option value="mech">MECH</option>
+          <option value="civil">CIVIL</option>
+        </select>
+        <br />
+        <label id="hd">Interests (Select all that apply):</label>
+        <div id="interests">
+          <div id="int1">
+            <input type="checkbox" id="web" name="interest" value="web" />
+            <label for="web">Web Development</label>
+          </div>
+          <div id="int2">
+            <input type="checkbox" id="design" name="interest" value="design" />
+            <label for="design">UI/UX Design</label>
+          </div>
+          <div id="int3">
+            <input type="checkbox" id="ai" name="interest" value="ai" />
+            <label for="ai">Artificial Intelligence</label>
+          </div>
+          <div id="int4">
+            <input type="checkbox" id="ml" name="interest" value="ml" />
+            <label for="ml">Machine Learning</label>
+          </div>
+          <div id="int5">
+            <input type="checkbox" id="ds" name="interest" value="ds" />
+            <label for="ds">Data Science</label>
+          </div>
+        </div>
+        <br />
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </body>
+</html>
